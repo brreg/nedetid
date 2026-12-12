@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html xml:lang="no" lang="no">
+	<head>
+		<meta http-equiv="content-type" content="text/html; charset=UTF-8">
+		<meta charset="UTF-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<meta http-equiv="X-UA-Compatible" content="IE=edge">
+		<meta name="keywords" content="Brønnøysundregistrene">
+		<!-- The above 3 meta tags *must* come first in the head; any other head content must come *after* these tags -->
+		<link rel="icon" type="image/png" href="br-favicon.png">
+		<title>Tjenesten er utilgjengelig | Brønnøysundregistrene</title>
+		<style>
+			body {
+				margin: 15px;
+				font-family: Arial, sans-serif;
+			}
+			
+			main {
+				width: 100%;
+				max-width: 600px;
+				margin: auto;
+			}
+			
+			h1, h2 {
+				font-weight: normal;
+			}
+			
+			img.logo {
+				max-width: 300px;
+				width: 100%;
+				min-width: 200px;
+			}
+			
+			img.nedetid {
+				max-width: 100%; 
+				min-width: 200px;
+			}			
+		</style>
+	</head>
+	<body>
+		<main>
+			<p><img src="brreg_logo.svg" alt="Brønnøysundregistrene logo" class="logo"></p>
+			
+			<h1>Tjenesten er utilgjengelig</h1>
+			
+			<p>Tjenesten er utilgjengelig for øyeblikket på grunn av planlagt vedlikehold. Vi beklager eventuelle problemer dette får for deg.</p>
+			
+			<div lang="en">
+				<h2>The service is unavailable</h2>
+				<p>The service is temporarily unavailable due to planned maintenance. We apologise if this may cause any problems for you.</p>
+			</div>
+			
+			<p><img src="nedetid.png" alt="skiftnøkkel - illustrasjon" class="nedetid"></p>
+		</main>
+	</body>
+</html>
